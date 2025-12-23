@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Pastel Stationery & Gifts</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        :root {
+            --pastel-pink: #ffd6e0;
+            --pastel-lavender: #e2d1f9;
+            --pastel-mint: #d0f0c0;
+            --pastel-peach: #ffdfd3;
+        }
+        
+        .about-hero {
+            background: linear-gradient(135deg, var(--pastel-mint), var(--pastel-peach));
+            padding: 5rem 0;
+            margin-bottom: 3rem;
+        }
+        
+        .navbar {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        
+        .story-section, .team-section {
+            padding: 4rem 0;
+        }
+        
+        .img-round {
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .img-round:hover {
+            transform: scale(1.03);
+        }
+        
+        .team-card {
+            border: none;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s;
+            margin-bottom: 30px;
+        }
+        
+        .team-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        
+        .team-img {
+            height: 250px;
+            object-fit: cover;
+        }
+        
+        .values-icon {
+            font-size: 2.5rem;
+            color: var(--pastel-lavender);
+            margin-bottom: 1rem;
+        }
+        
+        footer {
+            background-color: var(--pastel-lavender);
+            padding: 3rem 0;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container-fluid px-0">
+        <header>
+            <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+                <div class="container">
+                    <a class="navbar-brand" href="index.html">
+                        <h1 class="h4 mb-0">Pastel Stationery & Gifts</h1>
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="index.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="products.html">Products</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" href="about.html">About</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="contact.html">Contact</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <section class="about-hero text-center">
+            <div class="container">
+                <h1 class="display-4 fw-bold mb-3">Our Story</h1>
+                <p class="lead fs-3">Bringing joy through beautiful pastel stationery</p>
+            </div>
+        </section>
+
+        <section class="story-section">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 mb-4 mb-lg-0">
+                        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" 
+                             alt="Our workspace" 
+                             class="img-fluid img-round">
+                    </div>
+                    <div class="col-lg-6">
+                        <h2 class="mb-4">How We Began</h2>
+                        <p class="lead">We specialize in beautiful pastel stationery and unique gifts, handpicked to bring joy to your everyday life.</p>
+                        <p>Pastel Stationery & Gifts began as a small boutique studio passionate about creating stationery that makes people smile. What started as a hobby quickly grew into a beloved brand known for its quality and charming aesthetic.</p>
+                        <p>Each item in our collection is carefully selected or designed to bring a touch of happiness to your daily routine. We believe that even the simplest notes deserve to be written on something beautiful.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5" style="background-color: #f9f9f9;">
+            <div class="container">
+                <div class="row justify-content-center mb-5">
+                    <div class="col-lg-8 text-center">
+                        <h2 class="mb-4">Our Core Values</h2>
+                        <p class="lead">The principles that guide everything we do</p>
+                    </div>
+                </div>
+                <div class="row text-center">
+                    <div class="col-md-4 mb-4">
+                        <div class="values-icon">
+                            <i class="bi bi-heart-fill"></i>
+                        </div>
+                        <h3>Quality Craftsmanship</h3>
+                        <p>We source only the finest materials and work with skilled artisans to create products that last.</p>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="values-icon">
+                            <i class="bi bi-palette-fill"></i>
+                        </div>
+                        <h3>Beautiful Design</h3>
+                        <p>Every item is chosen for its aesthetic appeal and ability to brighten your day.</p>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="values-icon">
+                            <i class="bi bi-globe"></i>
+                        </div>
+                        <h3>Sustainable Practices</h3>
+                        <p>We're committed to eco-friendly production and responsible sourcing.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="team-section">
+            <div class="container">
+                <div class="row justify-content-center mb-5">
+                    <div class="col-lg-8 text-center">
+                        <h2 class="mb-3">Customer Reviews</h2>
+                        <p class="lead">The Promises We Follows</p>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="team-card">
+                            
+                            <div class="card-body text-center">
+                                <h3 class="card-title">Siya Shah</h3>
+                                <p class="text-muted">Teacher</p>
+                                <p class="card-text">One of the best shop to visit for different collections of academic activities.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="team-card">
+                            
+                            <div class="card-body text-center">
+                                <h3 class="card-title">John Kohli</h3>
+                                <p class="text-muted">Businessman</p>
+                                <p class="card-text">All products are good and available at effective price.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="team-card">
+                        
+                            <div class="card-body text-center">
+                                <h3 class="card-title">Rehan Oza</h3>
+                                <p class="text-muted">Student</p>
+                                <p class="card-text">It makes sure every customer has a delightful experience with them.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 order-lg-2 mb-4 mb-lg-0">
+                        <img src="images/a1.jpg">
+                    </div>
+                    <div class="col-lg-6 order-lg-1">
+                        <h2 class="mb-4">Trusts and Values</h2>
+                        <p class="lead">We're more than just a stationery shop - we're a center of creatives and stationery lovers.</p>
+                        <p>Visit our shop where we show creative items, from calligraphy to gift wrapping. We also partner with local artists to feature limited edition collections.</p>
+                        <a href="contact.html" class="btn btn-primary mt-3">Kindly Visit us !</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="text-center">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4 mb-3 mb-md-0">
+                        <h3>Quick Links</h3>
+                        <ul class="list-unstyled">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="products.html">Products</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4 mb-3 mb-md-0">
+                        <h3>Contact Us</h3>
+                        <p>hello@pastelshop.com<br>+91 98765 43210</p>
+                        <div class="social-icons">
+                            <a href="#" class="me-3"><i class="bi bi-instagram"></i></a>
+                            <a href="#" class="me-3"><i class="bi bi-facebook"></i></a>
+                            <a href="#" class="me-3"><i class="bi bi-pinterest"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <h3>Our Location</h3>
+                        <p>123 Stationery Lane<br>Creative District<br>Mumbai 400001</p>
+                    </div>
+                </div>
+                <hr class="my-4">
+                <p class="mb-0">© 2025 Pastel Stationery & Gifts. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
